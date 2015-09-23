@@ -13,9 +13,9 @@ Për t'i përcjellur të dhënat e shitjes klientit, duhet të përdoret klasa `
 
 Këto objekte duhet t'i përcillen si **listë** konstruktorit të SalesForm
 
-Pasi të përfundojë me sukses procesi i shitjes, instance variable `saleInfo` e klasës SalesForm do të përmbajë të dhënat e shitjes, duke përfshirë edhe pikët e fituara për secilin produkt të blerë.
+Pasi të përfundojë me sukses procesi i shitjes, instance variable `SaleInfo` e klasës SalesForm do të përmbajë të dhënat e shitjes, duke përfshirë edhe pikët e fituara për secilin produkt të blerë.
 
-## Integrimi
+## Instalimi
 
 Janë dy mënyra për ta integruar API klientin në aplikacionin tuaj:
 1. Duke përdorur NuGet Package Manager
@@ -39,6 +39,7 @@ Kur e kompajloni kodin burimor, duhet t'i importoni referencat (.dll filet) në 
 
 Poashtu, kujdesuni që në `App.config` të aplikacionit tuaj, në sekcionin `appSettings` të jenë edhe vlerat e konfigurimit nga file `App.config` që gjendet në folderin Mana.Cards.API/ 
 
+## Integrimi
 
 Në momentin e shitjes e thirrni komponentën si vijon:
 
