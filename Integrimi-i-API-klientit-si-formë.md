@@ -18,6 +18,7 @@ Pasi të përfundojë me sukses procesi i shitjes, instance variable `SaleInfo` 
 ## Instalimi
 
 Janë dy mënyra për ta integruar API klientin në aplikacionin tuaj:
+
 1. Duke përdorur NuGet Package Manager
 2. Duke e kompajluar kodin burimor
 
