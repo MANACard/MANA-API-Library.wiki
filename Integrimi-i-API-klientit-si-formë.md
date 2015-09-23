@@ -45,8 +45,6 @@ Poashtu, kujdesuni që në `App.config` të aplikacionit tuaj, në sekcionin `ap
 Në momentin e shitjes e thirrni komponentën si vijon:
 
 ```
-#!csharp
-
 	var items = new List<SalesLineItem>();
 	
 	var item1 = new SalesLineItem(){
