@@ -18,6 +18,7 @@ Këto objekte duhet t'i përcillen si listë konstruktorit të SalesForm
 Janë dy mënyra për ta integruar API klientin në aplikacionin tuaj:
 
 mund ta instaloni librarinë nga NuGet me komandën:
+
     install-package Mana.Cards.Client
 
 ose ta bëni "Build" vet. Nëse e zgjidhni rrugën e dytë, atëherë duhet ta bëni "Build" në një nga konfiguracionet ``ProductionLib`` ose ``TestLib``. 
