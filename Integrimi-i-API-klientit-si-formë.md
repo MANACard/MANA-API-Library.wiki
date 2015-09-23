@@ -28,6 +28,8 @@ Për ta instaluar librarinë, në Package Manager Console, duhet të shkruani ko
 
     install-package Mana.Cards.Client
 
+Përparësi e kësaj metode është se automatikisht përfshihen të gjitha referencat e nevojshme, si dhe shtohen config keys të nevojshëm në App.config, dhe e juaja mbetet vetëm t'i ndryshoni ato. Poashtu, në raste kur bëjmë ndonjë update, ju nevojitet që vetëm ta bëni update nuget paketën për të marrë verzionin e fundit.
+
 ### Duke e kompajluar kodin burimor
 Kur e kompajloni kodin burimor, duhet t'i importoni referencat (.dll filet) në aplikacionin tuaj, e të kërkuarat janë: 
 * Mana.Cards.API.dll
