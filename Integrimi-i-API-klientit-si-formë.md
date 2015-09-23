@@ -1,5 +1,5 @@
 # Integrimi si formë
-Nëse gjuha programuese është një nga gjuhët e .NET platformës, atëherë integrimi i këtij komponenti bëhet me lehtësi të madhe. Thjesht, kjo është një formë, të cilën ju do ta thirrni nga aplikacioni i juaj, p.sh pas inicimit të shitjes, dhe e cila më pastaj do t'ju kthejë si përgjigje një objekt të tipit `SaleInfo` i cili përmban informata në lidhje me shitjen si pikët e fituara (`RewardedPoints`), pikët e shfrytëzuara (`RedeemedPoints`), vlera monetare e shfrytëzuar (`RedeemedMonetaryValue`), vlera të cilat mund t'i përdorni për të mbajtur shënime në aplikacionin tuaj. 
+Nëse aplikacioni juaj është programuar në një nga gjuhët e .NET platformës, atëherë integrimi i këtij komponenti bëhet me lehtësi të madhe. Thjesht, kjo është një formë, të cilën ju do ta thirrni nga aplikacioni i juaj, p.sh pas inicimit të shitjes, dhe e cila më pastaj do t'ju kthejë si përgjigje një objekt të tipit `SaleInfo` i cili përmban informata në lidhje me shitjen si pikët e fituara (`RewardedPoints`), pikët e shfrytëzuara (`RedeemedPoints`), vlera monetare e shfrytëzuar (`RedeemedMonetaryValue`), vlera të cilat mund t'i përdorni për të mbajtur shënime në aplikacionin tuaj. 
 
 ## Formati për komunikim me API Clientin
 
