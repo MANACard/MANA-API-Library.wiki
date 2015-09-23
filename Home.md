@@ -10,13 +10,13 @@ Kjo librari përbehet nga dy komponenta
 
 ## Integrimi i API Klientit në aplikacionet tuaja
 
-Ekzistojnë dy mënyra se si mund të integrohet API klienti në aplikacionin tuaj: 
+API klienti mund të integrohet në dy mënyra në aplikacionin tuaj:
 
-- Mënyra e parë është që klienti të shtohet si referencë dhe forma të thirret nga aplikacioni juaj, me parametra hyrës. Më shumë informata mund të gjeni [kētu](https://github.com/MANACard/MANA-API-Library/wiki/Integrimi-i-API-klientit-si-form%C3%AB).
+- Mënyra e parë është që klienti të shtohet si referencë dhe klasa përkatëse të thirret nga aplikacioni juaj, me parametra hyrës. Më shumë informata mund të gjeni [kētu](https://github.com/MANACard/MANA-API-Library/wiki/Integrimi-i-API-klientit-si-form%C3%AB).
 - Mënyra e dytë është që aplikacioni të startohet si proces, duke e pasur si parametër hyrës një file i cili përmban detajet e shitjes. Më shumë informata mund të gjeni [kētu](https://github.com/MANACard/MANA-API-Library/wiki/Integrimi-i-API-Klientit-si-proces).
 
 ## Konfigurimi
-Pa marrë parasysh se cilën mënyrë të integrimit e përdorni, në të gjitha rastet duhet t'i keni parasysh disa parametra të aplikacionit të cilat mund të ndryshohen në config filen përkatës. Ato janë si mëposhtë:
+Pa marrë parasysh se cilën mënyrë të integrimit e përdorni, në të gjitha rastet duhet t'i keni parasysh disa parametra të aplikacionit, të cilat mund të ndryshohen në config filen përkatës. Ato janë si mëposhtë:
 
 - **ManaAuthID** - Auth ID e pikës së shitjes
 - **ManaAPIKey** - API Key i pikës së shitjes
@@ -26,4 +26,3 @@ Pa marrë parasysh se cilën mënyrë të integrimit e përdorni, në të gjitha
 - **PrintCouponOnRedeem** - (true/false) Varësisht se a dëshironi të printohet kupon me rastin e shfrytëzimit të pikëve
 - **OpenCouponFile** - (true/false) Varësisht se a dëshironi që në fund të shitjes të hapet file i kuponit si fotografi
 - **CouponsPath** - Folderi ku do të ruhen kuponat
-
