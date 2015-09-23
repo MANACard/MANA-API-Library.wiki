@@ -18,12 +18,17 @@ Pasi të përfundojë me sukses procesi i shitjes, instance variable `saleInfo` 
 ## Integrimi
 
 Janë dy mënyra për ta integruar API klientin në aplikacionin tuaj:
+1. Duke përdorur NuGet Package Manager
+2. Duke e kompajluar kodin burimor
 
-mund ta instaloni librarinë nga NuGet me komandën:
+### Duke e përdorur NuGet Package Manager
+
+Për ta instaluar librarinë, në Package Manager Console, duhet të shkruani komandën:
 
     install-package Mana.Cards.Client
 
-ose ta bëni "Build" vet. Nëse e zgjidhni rrugën e dytë, atëherë duhet ta bëni "Build" në një nga konfiguracionet ``ProductionLib`` ose ``TestLib``. 
+### Duke e kompajluar kodin burimor
+Nëse e zgjidhni rrugën e dytë, atëherë duhet ta bëni "Build" në një nga konfiguracionet ``ProductionLib`` ose ``TestLib``. 
 
 Në të dyja rastet, duhet t'i importoni referencat (.dll filet) në aplikacionin tuaj, e të kërkuarat janë: 
 * Mana.Cards.API.dll
