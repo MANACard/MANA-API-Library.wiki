@@ -16,14 +16,14 @@ Ekzistojnë dy mënyra se si mund të integrohet API klienti në aplikacionin tu
 - Mënyra e dytë është që aplikacioni të startohet si proces, duke e pasur si parametër hyrës një file i cili përmban detajet e shitjes. Më shumë informata mund të gjeni [kētu](https://github.com/MANACard/MANA-API-Library/wiki/Integrimi-i-API-Klientit-si-proces).
 
 ## Konfigurimi
-Pa marrë parasysh se cilën mënyrë të integrimit e përdorni, në të gjitha rastet duhet t'i keni parasysh disa parametra të aplikacionit të cilat mund të ndryshohen në filen `Mana.Cards.Client.exe.config`. Ato janë si mëposhtë:
+Pa marrë parasysh se cilën mënyrë të integrimit e përdorni, në të gjitha rastet duhet t'i keni parasysh disa parametra të aplikacionit të cilat mund të ndryshohen në config filen përkatës. Ato janë si mëposhtë:
 
-- **APIUrl** - URL e API-t, e cila duhet të ndryshojë varësisht prej asaj se a jeni duke e përdorur test apo production API
-- **CardsEndpoint** - Ky është subjekt i ndryshimit nga ana e zhvilluesve të API-t
-- **SalesEndpoint** - Ky është subjekt i ndryshimit nga ana e zhvilluesve të API-t
 - **ManaAuthID** - Auth ID e pikës së shitjes
 - **ManaAPIKey** - API Key i pikës së shitjes
 - **Client.WriteToFile** - File në të cilin aplikacioni eksporton rezultatin e shitjes (vlen për integrimin e API klientit si proces)
 - **OfflineAPI.StorageFolder** - Folder-i ku aplikacioni i ruan shitjet të cilat nuk janë të suksesshme, për t'i sinkronizuar ato më vonë me server. **Sigurohuni që folderi të lejojë qasje për të shkruar në të për përdoruesin aktual të sistemit**
-
+- **PrintCouponOnCollect** - (true/false) Varësisht se a dëshironi të printohet kupon me rastin e fitimit të pikëve
+- **PrintCouponOnRedeem** - (true/false) Varësisht se a dëshironi të printohet kupon me rastin e shfrytëzimit të pikëve
+- **OpenCouponFile** - (true/false) Varësisht se a dëshironi që në fund të shitjes të hapet file i kuponit si fotografi
+- **CouponsPath** - Folderi ku do të ruhen kuponat
 
