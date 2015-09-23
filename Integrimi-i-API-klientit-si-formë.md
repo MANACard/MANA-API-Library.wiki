@@ -17,7 +17,14 @@ Këto objekte duhet t'i përcillen si listë konstruktorit të SalesForm
 
 Për ta integruar API klientin në aplikacionin tuaj, mund ta shkarkoni librarinë të para-kompajluar (pre-compiled) ose ta bëni "Build" vet. Nëse e zgjidhni rrugën e dytë, atëherë duhet ta bëni "Build" në një nga konfiguracionet ``ProductionLib`` ose ``TestLib``. 
 
-Në të dyja rastet, duhet t'i importoni referencat (.dll filet) në aplikacionin tuaj, e të kërkuarat janë: `Mana.Cards.API.dll`, `Mana.Cards.Client.dll`, `MetroFramework.dll` dhe `Newtonsoft.Json.dll`. 
+Në të dyja rastet, duhet t'i importoni referencat (.dll filet) në aplikacionin tuaj, e të kërkuarat janë: 
+* Mana.Cards.API.dll
+* Mana.Cards.Client.dll
+* Mana.Cards.Client.Registration.exe
+* Mana.Cards.Client.Registration.exe.dll
+* Mana.Cards.OfflineAPI.dll
+* MetroFramework.dll
+* Newtonsoft.Json.dll
 
 Poashtu, kujdesuni që në `App.config` të aplikacionit tuaj, në sekcionin `appSettings` të jenë edhe këto vlera, që iu mundësojnë komunikimin me API
 
