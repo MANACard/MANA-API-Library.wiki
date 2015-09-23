@@ -28,24 +28,17 @@ Për ta instaluar librarinë, në Package Manager Console, duhet të shkruani ko
     install-package Mana.Cards.Client
 
 ### Duke e kompajluar kodin burimor
-Nëse e zgjidhni rrugën e dytë, atëherë duhet ta bëni "Build" në një nga konfiguracionet ``ProductionLib`` ose ``TestLib``. 
-
-Në të dyja rastet, duhet t'i importoni referencat (.dll filet) në aplikacionin tuaj, e të kërkuarat janë: 
+Kur e kompajloni kodin burimor, duhet t'i importoni referencat (.dll filet) në aplikacionin tuaj, e të kërkuarat janë: 
 * Mana.Cards.API.dll
 * Mana.Cards.Client.dll
 * Mana.Cards.Client.Registration.exe
-* Mana.Cards.Client.Registration.exe.dll
+* Mana.Cards.Client.Registration.exe.config
 * Mana.Cards.OfflineAPI.dll
 * MetroFramework.dll
 * Newtonsoft.Json.dll
 
-Poashtu, kujdesuni që në `App.config` të aplikacionit tuaj, në sekcionin `appSettings` të jenë edhe këto vlera, që iu mundësojnë komunikimin me API
+Poashtu, kujdesuni që në `App.config` të aplikacionit tuaj, në sekcionin `appSettings` të jenë edhe vlerat e konfigurimit nga file `App.config` që gjendet në folderin Mana.Cards.API/ 
 
-	<add key="ManaAuthID" value="Auth ID e pikës së shitjes"/>
-	    
-    <add key="ManaAPIKey" value="API key i pikës së shitjes"/>
-    
-**Shënim**: Këto dhe vlerat e tjera mund t'i merrni nga `Mana.Client.Cards.exe.config`. Ky file përmban edhe vlera të tjera të cilat i nevojiten API librarisë për të komunikuar me serverat e MANA-s.
 
 Në momentin e shitjes e thirrni komponentën si vijon:
 
