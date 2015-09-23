@@ -15,9 +15,9 @@ Këto objekte duhet t'i përcillen si **listë** konstruktorit të SalesForm
 
 Pasi të përfundojë me sukses procesi i shitjes, instance variable `SaleInfo` e klasës SalesForm do të përmbajë të dhënat e shitjes, duke përfshirë edhe pikët e fituara për secilin produkt të blerë.
 
-## Instalimi
+## Instalimi/Referencimi
 
-Janë dy mënyra për ta integruar API klientin në aplikacionin tuaj:
+Janë dy mënyra për ta referencuar API klientin në aplikacionin tuaj:
 
 1. Duke përdorur NuGet Package Manager
 2. Duke e kompajluar kodin burimor
