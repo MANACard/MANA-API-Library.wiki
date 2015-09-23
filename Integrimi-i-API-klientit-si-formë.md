@@ -11,7 +11,9 @@ Për t'i përcjellur të dhënat e shitjes klientit, duhet të përdoret klasa `
 - **Quantity** (int) - Sasia e produktit
 - **Price** (decimal) - Cmimi i produktit për copë
 
-Këto objekte duhet t'i përcillen si listë konstruktorit të SalesForm
+Këto objekte duhet t'i përcillen si **listë** konstruktorit të SalesForm
+
+Pasi të përfundojë me sukses procesi i shitjes, instance variable `saleInfo` e klasës SalesForm do të përmbajë të dhënat e shitjes, duke përfshirë edhe pikët e fituara për secilin produkt të blerë.
 
 ## Integrimi
 
