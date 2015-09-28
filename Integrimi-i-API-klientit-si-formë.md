@@ -8,7 +8,7 @@ Për t'i përcjellur të dhënat e shitjes klientit, duhet të përdoret klasa `
 - **Barcode** (string) - Barkodi i produktit
 - **Category** (string) - Kategoria e produktit
 - **Title** (string) - Titulli i produktit
-- **Quantity** (int) - Sasia e produktit
+- **Quantity** (decimal) - Sasia e produktit
 - **Price** (decimal) - Cmimi i produktit për copë
 
 Këto objekte duhet t'i përcillen si **listë** konstruktorit të SalesForm
