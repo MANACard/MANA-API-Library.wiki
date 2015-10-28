@@ -1,0 +1,46 @@
+# Integration as a process
+If your application is developed using some other programming language, apart from those of .NET Platform, or for other reasons you prefer not to reference our component in your application, you can use its functionalities by starting it as a process. Contrary to the previous method, the communication is accomplished using input and output files. So, you have to export the required sale data in a pre-defined format in a file, and then the location of this file should be passed as a parameter to the process. After the sale is completed, the process saves the sale information in another file, that you can read from, to obtain the sale information (such as rewarded points, etc).
+
+## Communication format with process
+As stated above, you will have to pass to the process, a file of CSV type, which contains the sale information, separated by commas. An example content of such a file would be as follows:  
+	
+	10390112,Coca Cola 3.5,Pijet,5,0.5
+	10285852,Uje rugove,Pijet,4,0.3
+	2915828,Garnier Fructis,"Shampona, Produkte zbukurimi, etj.",3,3.5
+	
+Each row contains information about a sale item, separated by commas whereby each value has the following meanings:
+
+- The first value = barcode of the product
+- The second value = title of the product
+- The third value = the category of the product
+- The fourth value = purchased units
+- The fifth value = price per unit
+
+After the sale has been completed, you have to read from another CSV file. This file is created in the same folder, that you provide for the Sale information. 
+
+The default name of the file is `saleInfo.csv` (it may be modified in `Mana.Cards.Client.exe.config`, by changing the `Client.WriteToFile` parameter). 
+
+An example of the format of this file is as follows:  
+
+	10393,0,0,14,14.2
+
+This file contains only one row, and as before, each value has a different meaning:
+
+- The first value = The Sale ID
+- The second value = Redeemed monetary value
+- The third value = Redeemed points
+- The fourth value = Rewarded points
+- The fifth value = Total (does not include the redeemed value)
+
+## Integration
+
+In order to invoke this component as a process, you would have to download the appropriate version, or build it yourself. You should place the files at a specific folder and call the executable file `Mana.Cards.Client.exe`
+
+An example how you would do this from command line is as follows: 
+
+	Mana.Cards.Client.exe "C:\Users\xyz\Documents\shitja.csv"
+	
+Before you integrate this, please make sure that the following conditions are met:  
+
+- The client computer should have .NET Framework installed, minimum version 3.5
+- The folder where you place the sale information file does not have write or read restrictions.
