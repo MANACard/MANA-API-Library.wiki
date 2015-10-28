@@ -44,14 +44,3 @@ Para se ta integroni këtë ju lutemi të siguroheni që kushtet e mëposhtme ja
 
 - Kompjuteri i klientit e ka të instaluar minimum .NET Framework 4.0
 - Folderi ku e vendosni filen e shitjes nuk ka restrikcione për shkrim apo lexim të fileve.
-
-### Të dhënat e shitjes që shkruhen në filen saleInfo.csv
-
-
-Në mënyrë që ta keni më të lehtë menaxhimin e shitjeve me Kartelën MANA si dhe raportimin në aplikacionin tuaj për POS, sygjerojmë që të shtoni tri produkte si më poshtë:
-
-- Mana të fituara, i cili do ta merrte vlerën e pikëve të fituara, respektivisht `Elementi i katërt` nga file që gjenerohet nga shitja.
-- Mana të shpenzuara, i cili do ta merrte vlerën e pikëve të shfrytëzuara, respektivisht `Elementi i katërt` nga file që gjenerohet nga shitja.
-- Mana EURO të shpenzuara, e cila do ta merrte vlerën monetare (EURO) të shfrytëzuar, respektivisht `Elementi i katërt` nga file që gjenerohet nga shitja. 
-
-Kuptohet, këto produkte do të shtoheshin në shitje vetëm kur shitja bëhet me Kartelën 'Mana'. Për 'produktin' e fundit, preferohet që vlera e tij të jetë gjithmonë me minus (-) për shkak se kjo vlerë do të shfaqet në faturë fiskale, dhe do të figurojë si zbritje në totalin e shitjes. 
