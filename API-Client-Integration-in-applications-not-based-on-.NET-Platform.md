@@ -4,33 +4,35 @@ If your application is developed using some other programming language, apart fr
 ## Communication format with process
 As stated above, you will have to pass to the process, a file of CSV type, which contains the sale information, separated by commas. An example content of such a file would be as follows:  
 	
-	10390112,Coca Cola 3.5,Pijet,5,0.5
-	10285852,Uje rugove,Pijet,4,0.3
-	2915828,Garnier Fructis,"Shampona, Produkte zbukurimi, etj.",3,3.5
+	"10390112","Coca Cola 3.5","Drinks","5","0.5"
+	"10285852","Uje Rugove","Drinks","4","0.3"
+	"2915828","Garnier Fructis","Beauty products etc.","3","3.5"
 	
 Each row contains information about a sale item, separated by commas whereby each value has the following meanings:
 
-- The first value = barcode of the product
+- The first value = barcode of the product or any other code that **uniquely** identifies this product
 - The second value = title of the product
 - The third value = the category of the product
-- The fourth value = purchased units
+- The fourth value = quantity
 - The fifth value = price per unit
 
 After the sale has been completed, you have to read from another CSV file. This file is created in the same folder, that you provide for the Sale information. 
 
-The default name of the file is `saleInfo.csv` (it may be modified in `Mana.Cards.Client.exe.config`, by changing the `Client.WriteToFile` parameter). 
+The name of the file is the same as the one you pass containing the Sale data, except that in this case the extension of the file is ".mana". 
 
 An example of the format of this file is as follows:  
 
-	10393,0,0,14,14.2
+	"10393",0,0,"14","14.2", "0.14", "0"
 
 This file contains only one row, and as before, each value has a different meaning:
 
-- The first value = The Sale ID
+- The first value = The Transaction (Sale) ID that uniquely identifies the Sale
 - The second value = Redeemed monetary value
 - The third value = Redeemed points
 - The fourth value = Rewarded points
 - The fifth value = Total (does not include the redeemed value)
+- The sixth value = Rewarded monetary value
+- The seventh value = Discount value
 
 ## Integration
 
@@ -38,8 +40,10 @@ In order to invoke this component as a process, you would have to download the a
 
 An example how you would do this from command line is as follows: 
 
-	Mana.Cards.Client.exe "C:\Users\xyz\Documents\shitja.csv"
-	
+	Mana.Cards.Client.exe "C:\Users\xyz\Documents\sale.csv"
+
+The results of the Sale would be found at: `C:\Users\xyz\Documents\sale.mana`
+
 Before you integrate this, please make sure that the following conditions are met:  
 
 - The client computer should have .NET Framework installed, minimum version 3.5
