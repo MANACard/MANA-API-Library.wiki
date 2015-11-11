@@ -1,7 +1,7 @@
 # Integration as a process
 If your application is developed using some other programming language, apart from those of .NET Platform, or for other reasons you prefer not to reference our component in your application, you can use its functionalities by starting it as a process. Contrary to the previous method, the communication is accomplished using input and output files. So, you have to export the required sale data in a pre-defined format in a file, and then the location of this file should be passed as a parameter to the process. After the sale is completed, the process saves the sale information in another file, that you can read from, to obtain the sale information (such as rewarded points, etc).
 
-## Communication format with process
+## Sale creation
 As stated above, you will have to pass to the process, a file of CSV type, which contains the sale information, separated by commas. An example content of such a file would be as follows:  
 	
 	"10390112","Coca Cola 3.5","Drinks","5","0.5", 8
@@ -44,6 +44,13 @@ An example how you would do this from command line is as follows:
 	Mana.Cards.Client.exe "C:\Users\xyz\Documents\sale.csv"
 
 The results of the Sale would be found at: `C:\Users\xyz\Documents\sale.mana`
+
+## Sale modification 
+You would need this option when somebody returns a product, or you want to make a correction, such as the number of points redeemed. In this case, you have to pass the Sale ID as a second parameter to the process call: 
+
+	Mana.Cards.Client.exe "C:\Users\xyz\Documents\sale.csv" 19230905
+
+where 19230905 would be the Sale ID. The rest of the process is exactly the same as above.
 
 ## Sale Cancellation
 If for some reason you want to cancel a sale, you should pass the Sale ID returned from the API. For instance, if the Sale ID is 1312931923, you would call the process as follows: 
