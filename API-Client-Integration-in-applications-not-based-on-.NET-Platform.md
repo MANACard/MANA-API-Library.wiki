@@ -57,10 +57,17 @@ If for some reason you want to cancel a sale, you should pass the Sale ID return
 
         Mana.Cards.Client.exe CANCEL 1312931923
 
-In the event of success, the exit code of the process is 0. There are two other exit codes that you may encounter that signal an error: 
+## Error and success handling
+You have to wait for the process to exit in order to be able to determine whether the operation was successful or not. Exit codes are used to signal success or error of an operation.
+
+In the event of success, the exit code of the process is 0. 
+
+There are two other exit codes that you may encounter that signal an error: 
 
 `403` - You are not authorized to cancel the sale (You can only cancel the sales that were made in the point of sale, whose API keys you're using)
+
 `500` - Other error
+
 
 Before you integrate this, please make sure that the following conditions are met:  
 
