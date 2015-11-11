@@ -44,6 +44,16 @@ An example how you would do this from command line is as follows:
 
 The results of the Sale would be found at: `C:\Users\xyz\Documents\sale.mana`
 
+## Sale Cancellation
+If for some reason you want to cancel a sale, you should pass the Sale ID returned from the API. For instance, if the Sale ID is 1312931923, you would call the process as follows: 
+
+        Mana.Cards.Client.exe CANCEL 1312931923
+
+In the event of success, the exit code of the process is 0. There are two other exit codes that you may encounter that signal an error: 
+
+`403` - You are not authorized to cancel the sale (You can only cancel the sales that were made in the point of sale, whose API keys you're using)
+`500` - Other error
+
 Before you integrate this, please make sure that the following conditions are met:  
 
 - The client computer should have .NET Framework installed, minimum version 3.5
