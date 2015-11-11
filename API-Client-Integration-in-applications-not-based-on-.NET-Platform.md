@@ -68,7 +68,7 @@ There are two other exit codes that you may encounter that signal an error:
 
 `500` - Other error
 
-
+## Minimum requirements
 Before you integrate this, please make sure that the following conditions are met:  
 
 - The client computer should have .NET Framework installed, minimum version 3.5
