@@ -4,9 +4,9 @@ If your application is developed using some other programming language, apart fr
 ## Communication format with process
 As stated above, you will have to pass to the process, a file of CSV type, which contains the sale information, separated by commas. An example content of such a file would be as follows:  
 	
-	"10390112","Coca Cola 3.5","Drinks","5","0.5"
-	"10285852","Uje Rugove","Drinks","4","0.3"
-	"2915828","Garnier Fructis","Beauty products etc.","3","3.5"
+	"10390112","Coca Cola 3.5","Drinks","5","0.5", 8
+	"10285852","Uje Rugove","Drinks","4","0.3", 8
+	"2915828","Garnier Fructis","Beauty products etc.","3","3.5", 0
 	
 Each row contains information about a sale item, separated by commas whereby each value has the following meanings:
 
@@ -15,6 +15,7 @@ Each row contains information about a sale item, separated by commas whereby eac
 - The third value = the category of the product
 - The fourth value = quantity
 - The fifth value = price per unit
+- The sixth value = VAT (0, 8 or 18)
 
 After the sale has been completed, you have to read from another CSV file. This file is created in the same folder, that you provide for the Sale information. 
 
