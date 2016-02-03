@@ -15,6 +15,7 @@ Cdo rresht përmban të dhëna për shitjen të ndara me presje, ku secili eleme
 - Elementi i tretë = kategoria e produktit
 - Elementi i katërt = njësitë e blera
 - Elementi i pestë = cmimi për njësi
+- Elementi i gjashtë = kategoria e TVSH (0, 8 ose 18)
 
 Pasi të ketë përfunduar punën procesi, atëherë ju duhet të lexoni rezultatet nga një CSV file tjetër. Ky file krijohet në të njejtin folder ku gjendet edhe file i cili përmban të dhënat e shitjes. 
 
@@ -31,6 +32,7 @@ Ky file përmban vetëm një rresht, dhe sikurse më parë, secili element ka ku
 - Elementi i tretë = Pikët e shfrytëzuara
 - Elementi i katërt = Pikët e fituara
 - Elementi i pestë = Totali (pa zbritje)
+- Elementi i gjashtë = Vlera monetare e pikëve të fituara
 
 ## Integrimi
 
